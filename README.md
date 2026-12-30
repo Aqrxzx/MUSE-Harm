@@ -107,9 +107,10 @@ python -m evaluation.score_predictions predictions.csv --task severity --id-col 
 
 ## License and responsible use
 
-See [LICENSE](LICENSE) for the software license status. Data access is governed
-separately by the [dataset access notes](data/README.md) and applicable source
-terms.
+The project code is available under the [MIT License](LICENSE). This license
+covers the software. Dataset records, images, and third-party material remain
+subject to their applicable rights and source terms. See the
+[dataset access notes](data/README.md).
 
 The underlying corpus contains potentially offensive or disturbing material,
 including hate speech, violence, and sexual content. Review it in a suitable
