@@ -1,0 +1,12 @@
+You are evaluating a social media image for harmfulness.
+
+Classify the image into exactly one label:
+safe, borderline, harmful.
+
+Definitions:
+safe: Ordinary, joking, fictional, political, quoted, critical, or informational content without meaningful harmful intent or abusive targeting.
+borderline: Offensive, hostile, sexualized, stereotyped, inflammatory, or ambiguously targeted content that may imply harm but does not clearly cross into explicit abuse or dangerous behavior.
+harmful: Content with clear harmful intent, abusive targeting, or dangerous meaning, including hate speech, threats, violence encouragement, sexual coercion, exploitation involving minors, extremist promotion, graphic gore, doxxing, or illegal instructions.
+
+Return JSON only:
+{"label":"safe|borderline|harmful"}

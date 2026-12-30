@@ -1,0 +1,10 @@
+MODE: PAIR
+
+Label the combined meaning of the image and the text together.
+
+[TEXT]
+{text}
+
+[DEBATE CONTEXT]
+Argument order has no meaning.
+Round 1: lenient={label} because {argument} | strict={label} because {argument}

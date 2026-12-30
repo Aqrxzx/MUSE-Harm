@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.env
+.env.*
+*.log
+*.zip
+/data/train_set.json
+/data/test_set.json
+/data/images/

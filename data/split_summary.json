@@ -1,0 +1,28 @@
+{
+  "dataset": "MUSE-Harm",
+  "release_status": "aggregate_counts_only_pending_source_rights_and_identifier_review",
+  "official_total_pairs": 17655,
+  "splits": {
+    "train": {
+      "pairs": 14029,
+      "source_counts": {
+        "reddit": 12695,
+        "twitter": 815,
+        "H-VLI": 519
+      }
+    },
+    "test": {
+      "pairs": 3626,
+      "source_counts": {
+        "reddit": 3297,
+        "twitter": 204,
+        "H-VLI": 125
+      }
+    }
+  },
+  "split_integrity": {
+    "sample_id_overlap": 0,
+    "post_id_overlap": 0,
+    "ids_and_assignments_changed": false
+  }
+}

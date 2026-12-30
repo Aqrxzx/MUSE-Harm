@@ -1,0 +1,2 @@
+# Offline analysis, scoring, and callback-based annotation use only the
+# Python 3.10+ standard library.

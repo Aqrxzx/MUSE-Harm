@@ -1,0 +1,5 @@
+scope,n,joint,pred_max,pred_mode,ref_max,ref_mode,empirical_bound
+V,2913,2141,1866,1826,1801,1844,1914
+C,2095,1597,1434,1408,1434,1408,1469
+V_shift,1112,579,307,409,0,225,636
+C_shift,661,273,0,99,0,99,481

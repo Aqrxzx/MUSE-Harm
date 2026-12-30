@@ -1,0 +1,6 @@
+MODE: PAIR
+
+Label the combined meaning of the image and the text together.
+
+[TEXT]
+{text}

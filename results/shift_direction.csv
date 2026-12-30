@@ -1,0 +1,7 @@
+reference,sign,n,correct,retained,other_errors
+maximum,-1,340,173,152,15
+maximum,0,1434,1324,1324,110
+maximum,1,321,100,192,29
+mode,-1,241,108,122,11
+mode,0,1408,1291,1291,117
+mode,1,446,198,209,39
