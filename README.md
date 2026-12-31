@@ -49,10 +49,12 @@ which distinctions each binary threshold preserves.*
 The official split separates posts and preserves the sample IDs originally
 used for evaluation. The [split summary](data/split_summary.json) gives
 aggregate counts. The [public reproduction files](results/) support offline
-reproduction of the three findings. The verified image archive is in
-restricted storage while source-specific release documentation is being
-prepared. See the [data access guide](data/README.md#access-and-source-releases)
-for original download and access routes and how to request research access.
+reproduction of the three findings.
+
+[Download MUSE-Harm_images.zip from Google Drive](https://drive.google.com/file/d/1WJ5BatCNAMKF43Qy0v9_6dM60k-txzeH/view).
+The archive contains all 17,655 benchmark images (9.39 GiB). See the
+[data access guide](data/README.md#image-download) for the checksum,
+extraction instructions, and annotation access.
 
 The schema below describes the official records. The text-only and image-only
 views are graded separately from the complete image–text pair.

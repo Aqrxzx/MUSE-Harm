@@ -5,13 +5,24 @@ The official split contains 14,029 training pairs and 3,626 test pairs. The
 available here. Run the [offline analysis](../analysis/REPRODUCE.md) to
 reproduce the three findings from the aggregate results.
 
+## Image download
+
+Download [MUSE-Harm_images.zip](https://drive.google.com/file/d/1WJ5BatCNAMKF43Qy0v9_6dM60k-txzeH/view)
+from Google Drive. It contains the 17,655 images in the official benchmark
+(9.39 GiB). Extract the archive next to the authorized split JSON files so
+that each relative `images/` path resolves.
+
+SHA-256 for `MUSE-Harm_images.zip`
+
+```text
+c56435780ca5b6b82b9d19b79e07ce4dc58be999852d271c05240e50060a7685
+```
+
 ## Access and source releases
 
-The verified image archive is staged in restricted storage. We will list
-source-specific downloads here as the corresponding release scope is
-documented. For research access, contact the authors through the paper.
-Include the source collections and fields you need, such as labels, text, or
-images, and describe your intended use.
+For sample-level annotations or official split files, contact the authors
+through the paper. Include the source collections and fields you need and
+describe your intended use.
 
 | Collection | Original access route |
 | --- | --- |
