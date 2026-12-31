@@ -48,10 +48,11 @@ which distinctions each binary threshold preserves.*
 
 The official split separates posts and preserves the sample IDs originally
 used for evaluation. The [split summary](data/split_summary.json) gives
-aggregate counts. See the [dataset access notes](data/README.md) for the
-release scope, authorized export procedure, and source restrictions. Sample-level
-JSON annotations and the Google Drive image archive are pending clearance.
-Contact the authors through the paper for research access.
+aggregate counts. The [public reproduction files](results/) support offline
+reproduction of the three findings. The verified image archive is in
+restricted storage while source-specific release documentation is being
+prepared. See the [data access guide](data/README.md#access-and-source-releases)
+for original download and access routes and how to request research access.
 
 The schema below describes the official records. The text-only and image-only
 views are graded separately from the complete image–text pair.

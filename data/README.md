@@ -1,35 +1,31 @@
-# Dataset files
+# Dataset access
 
-Sample-level JSON annotations and the image archive remain pending clearance. The official local split was verified (14,029 training pairs and
-3,626 test pairs; 17,655 total), but the source-specific redistribution rights
-and the public-release implications of source-derived post identifiers have not
-been documented as cleared. The corpus combines Reddit, Twitter/X, and H-VLI
-material, and the image files have mixed provenance. No individual sample IDs,
-post IDs, text, URLs, images, or per-sample labels are provided here pending
-that clearance.
+The official split contains 14,029 training pairs and 3,626 test pairs. The
+[split summary](split_summary.json) and [aggregate results](../results/) are
+available here. Run the [offline analysis](../analysis/REPRODUCE.md) to
+reproduce the three findings from the aggregate results.
 
-The aggregate split counts in `split_summary.json` are included for reference.
-This summary is not sufficient to reproduce per-sample evaluation. Once rights
-and release scope are confirmed, the exact official train/test records can be
-prepared without changing sample IDs or split assignments.
+## Access and source releases
 
-## Authorized access workflow
+The verified image archive is staged in restricted storage. We will list
+source-specific downloads here as the corresponding release scope is
+documented. For research access, contact the authors through the paper.
+Include the source collections and fields you need, such as labels, text, or
+images, and describe your intended use.
 
-Contact the authors through the paper for the current access procedure and
-identify which source collections your study requires. The original sources
-and their access terms remain relevant for any independently obtained items.
-The upstream [H-VLI repository](https://github.com/Sayur1n/H-VLI) provides
-its own attribution, dataset access, and source restrictions. Reddit and X
-material is subject to the respective platform terms and any applicable
-rights held by the original creators.
+| Collection | Original access route |
+| --- | --- |
+| Reddit | [Reddit for Researchers](https://support.reddithelp.com/hc/en-us/articles/49381918834964-Reddit-for-Researchers-Program) describes how to apply for research access. |
+| Direct Twitter/X | Use the [X API](https://docs.x.com/x-api/introduction) under the applicable [X Developer Policy](https://docs.x.com/developer-terms/policy). |
+| H-VLI image collection | The [H-VLI repository](https://github.com/Sayur1n/H-VLI#11-data-preparation) links to its splits and its image download. |
+| MMHS150K material used via H-VLI | The [original MMHS150K project page](https://gombru.github.io/2019/10/09/MMHS/) documents its files and download options. |
+| Facebook Hateful Memes material used via H-VLI | Access is through the [official dataset entry](https://www.drivendata.org/competitions/64/hateful-memes/) under the [dataset license](https://www.drivendata.org/competitions/64/hateful-memes/page/206/). |
 
-When the authors provide an authorized distribution, retain the original
-train/test assignment and sample IDs. Keep separately obtained images outside
-Git and resolve their paths using the authorized mapping. A per-sample
-evaluation uses the image paired with each sample ID and its reference grade;
-neither split should be reconstructed from the aggregate figures. The
-offline Findings script can be used directly with the aggregate files in
-this repository.
+The original access routes provide upstream material. Per-sample evaluation on
+MUSE-Harm also requires the MUSE-Harm split, reference labels, and image mapping.
+When using an authorized MUSE-Harm export, retain its sample identifiers and
+split assignments, and place each independently obtained image at the relative
+path specified by the authorized mapping.
 
 ## Preparing an authorized release
 
@@ -98,9 +94,8 @@ image bytes, including embedded metadata, before sharing.
 
 ### Google Drive publication checks
 
-There is no Google Drive link until an authorized archive has actually been
-uploaded. Before adding a link to the README, verify that (1) the link opens
-the intended `MUSE-Harm_images.zip` for a signed-out reader, (2) the downloaded
+Before adding a public Google Drive link, verify that (1) the intended
+`MUSE-Harm_images.zip` opens for a signed-out reader, (2) the downloaded
 file is a valid ZIP and its SHA-256 matches `release_manifest.json`, (3) its
 sample coverage matches the approved JSON and no unapproved files are present,
 and (4) the license/access statement matches the documented source permissions.
