@@ -15,6 +15,11 @@ text-only and image-only grades. For example, the caption “Time to take out th
 trash” can describe household waste, insult a speaker, or dehumanize a group,
 depending on what the image makes it refer to.
 
+![Figure 1. The same caption receives three severity grades under different visual contexts](assets/fig1-motivation.png)
+
+*Figure 1. Visual context changes the reading of the same caption and shows
+which distinctions each binary threshold preserves.*
+
 ## Key Findings
 
 1. **Binary scoring masks severity errors.** Across 13 systems, screening for
