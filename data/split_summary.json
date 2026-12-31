@@ -1,6 +1,6 @@
 {
   "dataset": "MUSE-Harm",
-  "release_status": "aggregate_counts_only_pending_source_rights_and_identifier_review",
+  "release_status": "public",
   "official_total_pairs": 17655,
   "splits": {
     "train": {
